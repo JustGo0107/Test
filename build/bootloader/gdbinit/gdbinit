@@ -1,0 +1,2 @@
+source /home/ywu/temp/Works/hello_world/build/bootloader/gdbinit/symbols
+source /home/ywu/temp/Works/hello_world/build/bootloader/gdbinit/connect

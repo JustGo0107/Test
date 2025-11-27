@@ -1,0 +1,6 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPath": "/home/ywu/esp/esp_idf/v5.5.1/esp-idf",
+  "idf.toolsPath": "/home/ywu/esp/esp_idf/esp_idf_tools",
+  "idf.pythonInstallPath": "/usr/bin/python3"
+}

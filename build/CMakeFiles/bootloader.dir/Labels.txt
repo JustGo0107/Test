@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/ywu/temp/Works/hello_world/build/CMakeFiles/bootloader
+/home/ywu/temp/Works/hello_world/build/CMakeFiles/bootloader.rule
+/home/ywu/temp/Works/hello_world/build/CMakeFiles/bootloader-complete.rule
+/home/ywu/temp/Works/hello_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/ywu/temp/Works/hello_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/ywu/temp/Works/hello_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/ywu/temp/Works/hello_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/ywu/temp/Works/hello_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/ywu/temp/Works/hello_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/ywu/temp/Works/hello_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
